@@ -10,13 +10,10 @@ Fast-paced arcade racing game playable instantly in any browser on **Android, iP
 - No download or sign-up required
 - Supports **Add to Home Screen (PWA)** for fullscreen offline play
 
-## Download Android APK
+## Downloads
 
-**[Download ApexRush.apk (v1.0.0)](https://github.com/majisouvik200725-cloud/apex-rush/releases/download/v1.0.0/ApexRush.apk)**
-
-- Lightweight (~378 KB), completely offline
-- Android 7.0+ (`minSdkVersion 24`)
-- Only requests `VIBRATE` permission for haptic feedback
+- **Android APK:** [Download ApexRush.apk (378 KB)](https://majisouvik200725-cloud.github.io/apex-rush/downloads/ApexRush.apk) — Android 7.0+ (`minSdkVersion 24`), completely offline, only uses `VIBRATE` permission
+- **itch.io / Newgrounds HTML5 Package:** [Download ApexRush-itchio.zip](https://majisouvik200725-cloud.github.io/apex-rush/downloads/ApexRush-itchio.zip) — Ready to upload directly as an HTML5 web game
 
 ## Install as an App (PWA)
 
@@ -26,4 +23,3 @@ Fast-paced arcade racing game playable instantly in any browser on **Android, iP
 ## Links
 
 - [Privacy Policy](https://majisouvik200725-cloud.github.io/apex-rush/privacy.html)
-- [Releases](https://github.com/majisouvik200725-cloud/apex-rush/releases)
